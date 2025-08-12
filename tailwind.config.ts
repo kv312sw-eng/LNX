@@ -64,8 +64,12 @@ export default {
         "primary-blue": "var(--primary-blue)",
         "gold-accent": "var(--gold-accent)",
         "dark-blue": "var(--dark-blue)",
+        "darker-blue": "var(--darker-blue)",
         "success-green": "var(--success-green)",
         "warning-orange": "var(--warning-orange)",
+        "accent-purple": "var(--accent-purple)",
+        "dark-gray": "var(--dark-gray)",
+        "medium-gray": "var(--medium-gray)",
       },
       fontFamily: {
         sans: ["var(--font-sans)"],

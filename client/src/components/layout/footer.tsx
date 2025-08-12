@@ -3,17 +3,17 @@ import { SiX, SiTelegram, SiDiscord, SiGithub } from "react-icons/si";
 
 const Footer = () => {
   return (
-    <footer className="bg-dark-blue text-white py-16">
+    <footer className="bg-darker-blue text-white py-16 border-t border-dark-gray/30">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="grid lg:grid-cols-4 gap-8 mb-8">
           {/* Brand */}
           <div className="lg:col-span-1">
             <div className="flex items-center space-x-3 mb-6">
-              <div className="w-12 h-12 bg-gradient-to-br from-primary-blue to-gold-accent rounded-xl flex items-center justify-center">
-                <span className="text-white font-bold text-xl">L</span>
+              <div className="w-12 h-12 bg-gradient-to-br from-gold-accent to-accent-purple rounded-xl flex items-center justify-center shadow-lg">
+                <span className="text-darker-blue font-bold text-xl">L</span>
               </div>
               <div className="text-2xl font-bold">
-                Lera<span className="text-primary-blue">Token</span>
+                Lera<span className="text-gold-accent">Token</span>
               </div>
             </div>
             <p className="text-gray-400 mb-6">
@@ -22,28 +22,28 @@ const Footer = () => {
             <div className="flex space-x-4">
               <a
                 href="#"
-                className="text-gray-400 hover:text-white transition-colors"
+                className="text-gray-400 hover:text-gold-accent transition-colors"
                 data-testid="footer-twitter-link"
               >
                 <SiX className="text-xl" />
               </a>
               <a
                 href="#"
-                className="text-gray-400 hover:text-white transition-colors"
+                className="text-gray-400 hover:text-gold-accent transition-colors"
                 data-testid="footer-telegram-link"
               >
                 <SiTelegram className="text-xl" />
               </a>
               <a
                 href="#"
-                className="text-gray-400 hover:text-white transition-colors"
+                className="text-gray-400 hover:text-gold-accent transition-colors"
                 data-testid="footer-discord-link"
               >
                 <SiDiscord className="text-xl" />
               </a>
               <a
                 href="#"
-                className="text-gray-400 hover:text-white transition-colors"
+                className="text-gray-400 hover:text-gold-accent transition-colors"
                 data-testid="footer-github-link"
               >
                 <SiGithub className="text-xl" />
@@ -58,7 +58,7 @@ const Footer = () => {
               <li>
                 <Link
                   href="/"
-                  className="text-gray-400 hover:text-white transition-colors"
+                  className="text-gray-400 hover:text-gold-accent transition-colors"
                   data-testid="footer-link-home"
                 >
                   Home
@@ -67,7 +67,7 @@ const Footer = () => {
               <li>
                 <Link
                   href="/token-info"
-                  className="text-gray-400 hover:text-white transition-colors"
+                  className="text-gray-400 hover:text-gold-accent transition-colors"
                   data-testid="footer-link-token-info"
                 >
                   Token Info
@@ -76,7 +76,7 @@ const Footer = () => {
               <li>
                 <Link
                   href="/roadmap"
-                  className="text-gray-400 hover:text-white transition-colors"
+                  className="text-gray-400 hover:text-gold-accent transition-colors"
                   data-testid="footer-link-roadmap"
                 >
                   Roadmap
@@ -85,7 +85,7 @@ const Footer = () => {
               <li>
                 <Link
                   href="/team"
-                  className="text-gray-400 hover:text-white transition-colors"
+                  className="text-gray-400 hover:text-gold-accent transition-colors"
                   data-testid="footer-link-team"
                 >
                   Team
@@ -94,7 +94,7 @@ const Footer = () => {
               <li>
                 <Link
                   href="/community"
-                  className="text-gray-400 hover:text-white transition-colors"
+                  className="text-gray-400 hover:text-gold-accent transition-colors"
                   data-testid="footer-link-community"
                 >
                   Community
@@ -110,7 +110,7 @@ const Footer = () => {
               <li>
                 <Link
                   href="/documentation"
-                  className="text-gray-400 hover:text-white transition-colors"
+                  className="text-gray-400 hover:text-gold-accent transition-colors"
                   data-testid="footer-link-whitepaper"
                 >
                   White Paper
@@ -119,7 +119,7 @@ const Footer = () => {
               <li>
                 <Link
                   href="/documentation"
-                  className="text-gray-400 hover:text-white transition-colors"
+                  className="text-gray-400 hover:text-gold-accent transition-colors"
                   data-testid="footer-link-documentation"
                 >
                   Documentation
@@ -128,7 +128,7 @@ const Footer = () => {
               <li>
                 <a
                   href="#"
-                  className="text-gray-400 hover:text-white transition-colors"
+                  className="text-gray-400 hover:text-gold-accent transition-colors"
                   data-testid="footer-link-smart-contract"
                 >
                   Smart Contract
@@ -137,7 +137,7 @@ const Footer = () => {
               <li>
                 <a
                   href="#"
-                  className="text-gray-400 hover:text-white transition-colors"
+                  className="text-gray-400 hover:text-gold-accent transition-colors"
                   data-testid="footer-link-audit-report"
                 >
                   Audit Report

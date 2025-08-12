@@ -33,13 +33,13 @@ const FeaturesSection = () => {
   ];
 
   return (
-    <section className="py-24 bg-white">
+    <section className="py-24 bg-gradient-to-b from-dark-gray to-darker-blue">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="text-center mb-16">
-          <h2 className="text-4xl lg:text-5xl font-bold text-dark-blue mb-6">
+          <h2 className="text-4xl lg:text-5xl font-bold text-white mb-6">
             Why Choose LeraToken?
           </h2>
-          <p className="text-lg text-gray-600 max-w-3xl mx-auto">
+          <p className="text-lg text-gray-300 max-w-3xl mx-auto">
             Built with cutting-edge technology and designed for the future of decentralized
             finance
           </p>
@@ -59,8 +59,8 @@ const FeaturesSection = () => {
                 >
                   <IconComponent className="text-white h-8 w-8" />
                 </div>
-                <h3 className="text-xl font-bold text-dark-blue mb-4">{feature.title}</h3>
-                <p className="text-gray-600">{feature.description}</p>
+                <h3 className="text-xl font-bold text-white mb-4">{feature.title}</h3>
+                <p className="text-gray-300">{feature.description}</p>
               </div>
             );
           })}
